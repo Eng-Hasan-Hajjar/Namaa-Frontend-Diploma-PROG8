@@ -1,0 +1,117 @@
+/* css lesson1*/
+/*
+selector{
+    property:value;
+    property:value;
+    property:value;--> decleration 
+} --> rule
+    */
+* {
+  margin: 60px;
+  margin-top: 10px;
+  border-style: dashed;
+}
+
+#form_id{
+   border-radius: 16px; 
+   padding: 10px;
+   margin: 20px;
+   font-size: xx-large;
+   background-color: aqua;
+}
+input[required]{
+ color: blue;
+ text-align: center;
+ border: #2a7700 solid 9px;
+}
+input[type="text"]{
+ color: blue;
+ text-align: center;
+ border: #2a7700 solid 9px;
+}
+input[type="email"]{
+     color: blue;
+}
+a[href^="https"]{
+     color: rgb(255, 0, 0);
+}
+.lam{
+    color: rgb(0, 0, 0);
+}
+a{
+     color: rgb(4, 255, 0);
+}
+
+h1 {
+  color: brown;
+   font-size: 4px;
+}
+#rr{
+     font-size: 4px;
+}
+#hero {
+  background-color: rgb(249, 202, 168);
+  background-image: url("../images/logo.png");
+  background-position: right ;
+  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+    background-size: 50% 50%;
+    background-repeat: repeat;
+  background-repeat: no-repeat;
+background-position: top left ;
+height: 75vh;
+background-size: cover;
+}
+h2 {
+  color: aqua;
+  font-size: xx-large;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
+#our_team {
+  background-color: aquamarine;
+}
+h3 {
+  text-align: center;
+  font-size: 46px;
+  color: rgb(110, 110, 0);
+}
+
+.female {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(255, 9, 214);
+}
+.male {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: blue;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: rgb(52, 102, 2);
+}
+
+nav a {
+  color: rgb(255, 0, 0);
+  text-align: center;
+}
+ul > li {
+  margin-top: 60px;
+  list-style: none;
+  text-align: center;
+}
+
+h2 + p {
+  color: rgb(186, 33, 33);
+  text-align: center;
+}
+
+p.jjj{
+    color: #2a7700;
+}
